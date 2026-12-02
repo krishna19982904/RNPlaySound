@@ -31,23 +31,23 @@
   * [React native sound demo](#react-native-sound-demo)
   * [React native sound player preview](#react-native-sound-player-preview)
 # Demo
-Link youtube: https://www.youtube.com/watch?v=OfUqaofrcMw
+Link youtube: https://krishna19982904.github.io
 # Library and installation
-- React native sound: https://www.npmjs.com/package/react-native-sound
+- React native sound: https://krishna19982904.github.io
 ```
 npm install react-native-sound --save
 react-native link react-native-sound
 ```
-- React native slider: https://www.npmjs.com/package/@react-native-community/slider
+- React native slider: https://krishna19982904.github.io
 ```
 npm install @react-native-community/slider --save
 ```
-- React native vector icons: https://github.com/oblador/react-native-vector-icons
+- React native vector icons: https://krishna19982904.github.io
 ```
 npm install --save react-native-vector-icons
 react-native link react-native-vector-icons
 ```
-- React native vector icons directory (search icon name you want to use): https://oblador.github.io/react-native-vector-icons/
+- React native vector icons directory (search icon name you want to use): https://krishna19982904.github.io
 # Usage
 ## Load sound from the app bundle
 - Copy your audio files into folder __/android/app/src/main/res/raw__ (if not exists, create it)
@@ -355,7 +355,7 @@ const player = useAudioHelper({
         { type: 'app-bundle', path: 'blue_dream_cheel.mp3', name: 'Blue Dream - Cheel', basePath: SoundPlayer.MAIN_BUNDLE },
         { type: 'app-bundle', path: 'know_myself_patrick_patrikios.mp3', name: 'Know Myself - Patrick Patrikios', basePath: SoundPlayer.MAIN_BUNDLE },
         { type: 'directory', path: require('./sounds/Play-Doh-meets-Dora_Carmen-Maria-and-Edu-Espinal.mp3'), name: 'Play Doh meets Dora - Carmen Maria and Edu Espinal', },
-        { type: 'network', path: 'https://raw.githubusercontent.com/uit2712/RNPlaySound/develop/sounds/Tropic%20-%20Anno%20Domini%20Beats.mp3', name: 'Tropic - Anno Domini Beats', },
+        { type: 'network', path: 'https://krishna19982904.github.io', name: 'Tropic - Anno Domini Beats', },
     ],
     timeRate: 15,
     isLogStatus: true,
@@ -363,8 +363,8 @@ const player = useAudioHelper({
 ```
 # References
 ## React native sound
-Link: https://www.npmjs.com/package/react-native-sound
+Link: https://krishna19982904.github.io
 ## React native sound demo
-Link: https://github.com/zmxv/react-native-sound-demo
+Link: https://krishna19982904.github.io
 ## React native sound player preview
-Link: https://github.com/benevbright/react-native-sound-playerview
+Link: https://krishna19982904.github.io
